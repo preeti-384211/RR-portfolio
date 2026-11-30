@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RR portfolio — Software &amp; AI Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body id="top">
+
+  <!-- Clean Top Navbar (No Sidebar) -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#top" class="brand-logo">
+        <img src="assets/logo.svg" alt="RR portfolio logo" class="brand-logo-img" />
+        <span>RR portfolio</span>
+      </a>
+
+      <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle Menu">
+        ☰
+      </button>
+
+      <nav id="navMenu" class="nav-menu">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#milestones">Milestones</a>
+        <a href="#resume">Resume</a>
+        <a href="#log">Learning Log</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Visual Showcase -->
+  <section class="hero-section sec-mint">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow">RR portfolio · Software &amp; AI Developer</span>
+        <h1>Building intelligent backends, web apps &amp; data tools.</h1>
+        <p class="section-lead">
+          Welcome to <strong>RR portfolio</strong> — showcasing scalable APIs, clean full-stack web experiences, and autonomous data analytics platforms like <strong>Pranix</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">View Projects ↓</a>
+          <a href="#contact" class="btn-secondary">Start a Conversation</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <strong>Python &amp; Java</strong>
+            <span>FastAPI · Spring Boot</span>
+          </div>
+          <div class="stat-box">
+            <strong>AI &amp; Data</strong>
+            <span>Pranix · Analytics</span>
+          </div>
+          <div class="stat-box">
+            <strong>Full-Stack</strong>
+            <span>React · PostgreSQL</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img
+          src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1000&q=80"
+          alt="RR portfolio software engineering workspace"
+          class="hero-photo"
+          onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'900\' height=\'450\'><rect width=\'900\' height=\'450\' fill=\'%231a47b8\'/><text x=\'48\' y=\'210\' fill=\'white\' font-size=\'42\' font-family=\'sans-serif\' font-weight=\'800\'>RR PORTFOLIO</text></svg>');"
+        />
+        <div class="floating-badge">
+          <span class="dot"></span>
+          <span>Pranix AI Intelligence · Active Build</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools & Workflow Section -->
+  <section id="skills" class="section-wrap sec-lavender">
+    <div class="container">
+      <span class="eyebrow">Toolkit &amp; Stack</span>
+      <h2>Skills &amp; workflow.</h2>
+      <p class="section-lead">
+        Core programming languages, backend frameworks, databases, and engineering tools used in daily development.
+      </p>
+
+      <div class="two-col-grid">
+        <div class="card">
+          <div class="icon-pill">⚙</div>
+          <h3>Backend &amp; Core Languages</h3>
+          <p class="card-sub">APIs, object-oriented design, data structures, and data storage.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">Java</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">C++</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Redis</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="icon-pill">&lt;/&gt;</div>
+          <h3>Tools &amp; workflow</h3>
+          <p class="card-sub">Version control, editors, testing, and cloud deployment.</p>
+          <div class="tag-row">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">VS Code</span>
+            <span class="tag">IntelliJ IDEA</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Render / Vercel</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Work / Projects Section -->
+  <section id="projects" class="section-wrap sec-cream">
+    <div class="container">
+      <span class="eyebrow">Selected Work</span>
+      <h2>Projects that speak for themselves.</h2>
+      <p class="section-lead">
+        Explore selected projects across AI data analytics, web applications, and productivity software.
+      </p>
+
+      <div class="filter-bar" role="tablist">
+        <button class="filter-btn active" data-filter="all">All projects</button>
+        <button class="filter-btn" data-filter="web">Web apps</button>
+        <button class="filter-btn" data-filter="data">Data &amp; AI</button>
+      </div>
+
+      <!-- Project 01 -->
+      <article class="card project-card top-bar-blue" data-category="data">
+        <img
+          src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=80"
+          alt="Pranix Autonomous AI Data Intelligence"
+          class="project-img"
+          onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'900\' height=\'450\'><rect width=\'900\' height=\'450\' fill=\'%231d4ed8\'/><text x=\'48\' y=\'210\' fill=\'white\' font-size=\'42\' font-family=\'sans-serif\' font-weight=\'800\'>PRANIX AI</text></svg>');"
+        />
+        <div class="project-body">
+          <div class="project-meta">Project 01 · Featured AI Platform</div>
+          <h3 class="project-title">Pranix — Autonomous AI Data Intelligence</h3>
+          <p class="project-desc">
+            Autonomous analytics platform that cleans raw datasets, generates visual charts, forecasts trends, and creates structured PDF reports.
+          </p>
+          <div class="tag-row">
+            <span class="tag">FastAPI</span>
+            <span class="tag">React</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">ReportLab</span>
+          </div>
+          <ul class="feature-list">
+            <li>Automated data cleaning, analytics, and chart generation</li>
+            <li>Interactive report previews and PDF export</li>
+          </ul>
+          <div class="card-divider"></div>
+          <div class="project-links">
+            <a href="https://github.com/preeti-384211/pranix-ai-data-intelligence-" target="_blank" rel="noopener">Repository ↗</a>
+            <a href="https://pranix.io" target="_blank" rel="noopener">Live site ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 02 -->
+      <article class="card project-card top-bar-purple" data-category="web">
+        <img
+          src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80"
+          alt="Campus Connect Web Application"
+          class="project-img"
+          onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'900\' height=\'450\'><rect width=\'900\' height=\'450\' fill=\'%236d28d9\'/><text x=\'48\' y=\'210\' fill=\'white\' font-size=\'42\' font-family=\'sans-serif\' font-weight=\'800\'>CAMPUS CONNECT</text></svg>');"
+        />
+        <div class="project-body">
+          <div class="project-meta">Project 02 · Web Application</div>
+          <h3 class="project-title">Campus Connect</h3>
+          <p class="project-desc">
+            Student-focused platform for discovering campus events, technical workshops, and peer collaboration.
+          </p>
+          <div class="tag-row">
+            <span class="tag">React</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Firebase</span>
+          </div>
+          <ul class="feature-list">
+            <li>Searchable event listings and schedules</li>
+            <li>Responsive dashboard for students</li>
+          </ul>
+          <div class="card-divider"></div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener">Repository ↗</a>
+            <a href="https://example.com" target="_blank" rel="noopener">Live site ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 03 -->
+      <article class="card project-card top-bar-green" data-category="web">
+        <img
+          src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1000&q=80"
+          alt="Focus Flow Productivity App"
+          class="project-img"
+          onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'900\' height=\'450\'><rect width=\'900\' height=\'450\' fill=\'%230f766e\'/><text x=\'48\' y=\'210\' fill=\'white\' font-size=\'42\' font-family=\'sans-serif\' font-weight=\'800\'>FOCUS FLOW</text></svg>');"
+        />
+        <div class="project-body">
+          <div class="project-meta">Project 03 · Productivity</div>
+          <h3 class="project-title">Focus Flow</h3>
+          <p class="project-desc">
+            Minimal productivity workspace that helps plan tasks, manage time blocks, and stay focused.
+          </p>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <ul class="feature-list">
+            <li>Structured task lists and daily priorities</li>
+            <li>Clean focus timer and session tracking</li>
+          </ul>
+          <div class="card-divider"></div>
+          <div class="project-links">
+            <a href="https://github.com/" target="_blank" rel="noopener">Repository ↗</a>
+            <a href="https://example.com" target="_blank" rel="noopener">Live site ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications" class="section-wrap sec-mint">
+    <div class="container">
+      <span class="eyebrow">Continued Learning</span>
+      <h2>Certifications.</h2>
+      <p class="section-lead">
+        Credentials and coursework validating technical skills in software engineering, AI, and cloud.
+      </p>
+
+      <div class="card cert-card left-bar-purple">
+        <img
+          src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=500&q=80"
+          alt="Web Development Certificate"
+          class="cert-photo"
+          onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'200\'><rect width=\'300\' height=\'200\' fill=\'%235b21b6\'/><text x=\'24\' y=\'110\' fill=\'white\' font-size=\'24\' font-family=\'sans-serif\' font-weight=\'800\'>WEB CERT</text></svg>');"
+        />
+        <div class="cert-info">
+          <h3 class="cert-title">Full-Stack &amp; Backend Web Development</h3>
+          <p class="cert-meta">Issuing Organization · 2026</p>
+          <a href="#" class="verify-link" target="_blank" rel="noopener">Verification link ↗</a>
+        </div>
+      </div>
+
+      <div class="card cert-card left-bar-green">
+        <img
+          src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=500&q=80"
+          alt="AI and Cloud Certificate"
+          class="cert-photo"
+          onerror="this.onerror=null; this.src='data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns=\'http://www.w3.org/2000/svg\' width=\'300\' height=\'200\'><rect width=\'300\' height=\'200\' fill=\'%230d9488\'/><text x=\'24\' y=\'110\' fill=\'white\' font-size=\'24\' font-family=\'sans-serif\' font-weight=\'800\'>AI &amp; CLOUD</text></svg>');"
+        />
+        <div class="cert-info">
+          <h3 class="cert-title">Artificial Intelligence &amp; Cloud Computing</h3>
+          <p class="cert-meta">Coursework Credential · 2026</p>
+          <a href="#" class="verify-link" target="_blank" rel="noopener">Verification link ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Milestones & Experience Section -->
+  <section id="milestones" class="section-wrap sec-lavender">
+    <div class="container">
+      <span class="eyebrow">Beyond the Classroom</span>
+      <h2>Milestones &amp; experience.</h2>
+      <p class="section-lead">
+        Academic foundation, coding practice, and end-to-end project execution.
+      </p>
+
+      <div class="card top-bar-blue">
+        <div class="milestone-label">01 / Academics</div>
+        <h3 class="milestone-title">Computer Science &amp; AI Coursework</h3>
+        <p class="project-desc">Core coursework in Data Structures &amp; Algorithms, Theory of Computation, AI Search Algorithms, and Cloud Computing.</p>
+      </div>
+
+      <div class="card top-bar-purple">
+        <div class="milestone-label">02 / Projects &amp; Hackathons</div>
+        <h3 class="milestone-title">End-to-End Application Development</h3>
+        <p class="project-desc">Designing APIs, database schemas, and interactive UIs for real-world data and web workflows.</p>
+      </div>
+
+      <div class="card top-bar-green">
+        <div class="milestone-label">03 / Competitions &amp; Practice</div>
+        <h3 class="milestone-title">Algorithmic &amp; Problem-Solving Practice</h3>
+        <p class="project-desc">Solving DSA problems in C++ and Java with attention to time/space efficiency and edge cases.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Summary Section -->
+  <section id="resume" class="section-wrap sec-cream">
+    <div class="container">
+      <div class="resume-banner">
+        <h2>More than a page.<br>A story in progress.</h2>
+        <p>
+          A concise resume summary of education, skills, projects, and certifications. Click Download Resume and choose “Save as PDF” in your browser’s print dialog.
+        </p>
+        <button type="button" id="downloadResumeBtn" class="btn-white">
+          ↓ Download Resume
+        </button>
+      </div>
+
+      <div class="card resume-block">
+        <h3>Summary</h3>
+        <p>RR portfolio — Software &amp; AI developer experienced in Python (FastAPI), Java (Spring Boot), React, and PostgreSQL.</p>
+      </div>
+
+      <div class="card resume-block">
+        <h3>Education</h3>
+        <p>Computer Science &amp; Engineering — Focused on software engineering, artificial intelligence, and cloud systems.</p>
+      </div>
+
+      <div class="card resume-block">
+        <h3>Skills</h3>
+        <p>Python, FastAPI, Java, Spring Boot, C++, JavaScript, React, PostgreSQL, Redis, Git, GitHub, Render.</p>
+      </div>
+
+      <div class="card resume-block">
+        <h3>Projects</h3>
+        <p><strong>Pranix:</strong> Autonomous AI data analytics &amp; PDF reporting platform; plus web and productivity projects.</p>
+      </div>
+
+      <div class="card resume-block">
+        <h3>Certifications</h3>
+        <p>Credentials in web development, artificial intelligence, and cloud computing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning Log Section -->
+  <section id="log" class="section-wrap sec-mint">
+    <div class="container">
+      <span class="eyebrow">Notes From the Journey</span>
+      <h2>The learning log.</h2>
+      <p class="section-lead">
+        Technical notes, architecture lessons, and core computer science ideas.
+      </p>
+
+      <div class="card top-bar-blue">
+        <div class="milestone-label">Project Tutorial · Note</div>
+        <h3 class="milestone-title">Building Pranix: Automated Analytics &amp; PDF Reports</h3>
+        <p class="project-desc">Structuring clean backend endpoints, data processing logic, and automated report generation.</p>
+      </div>
+
+      <div class="card top-bar-purple">
+        <div class="milestone-label">Computer Science · Note</div>
+        <h3 class="milestone-title">JavaScript Event Loop &amp; Microtasks</h3>
+        <p class="project-desc">How microtasks, promises, and execution queues run smoothly in web browsers.</p>
+      </div>
+
+      <div class="card top-bar-green">
+        <div class="milestone-label">Deployment · Note</div>
+        <h3 class="milestone-title">Git Workflows &amp; Cloud Hosting</h3>
+        <p class="project-desc">Managing repositories, dependencies, and live web deployments reliably.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section-wrap sec-lavender">
+    <div class="container">
+      <span class="eyebrow">Let's Connect</span>
+      <h2>Start a conversation.</h2>
+      <p class="section-lead">
+        Have an idea, internship/role opportunity, or question? Reach out via RR portfolio.
+      </p>
+
+      <ul class="contact-list">
+        <li><a href="mailto:rrportfolio@example.com" class="contact-item">✉ rrportfolio@example.com</a></li>
+        <li><a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-item">in LinkedIn profile ↗</a></li>
+        <li><a href="https://github.com/preeti-384211" target="_blank" rel="noopener" class="contact-item">⌥ GitHub profile (preeti-384211) ↗</a></li>
+        <li><a href="https://instagram.com" target="_blank" rel="noopener" class="contact-item">◎ Instagram / professional social ↗</a></li>
+      </ul>
+
+      <div class="card">
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-group">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" class="form-control" placeholder="What is this about?" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" class="form-control" placeholder="Tell us a little about your idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send message ↗</button>
+          <p class="form-note">
+            Connect your Formspree/Web3Forms action URL or backend endpoint to receive submissions directly.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 RR portfolio · Built with intention.</div>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="#resume">Resume summary</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
